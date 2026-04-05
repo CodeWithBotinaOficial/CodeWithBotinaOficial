@@ -1,276 +1,283 @@
-# <div align="center">🚀 Diego Botina | Software Engineer & System Architect</div>
-
+<!-- Banner with dynamic typing -->
 <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:0099CC,100:0077B5&height=200&section=header&text=Diego%20Botina&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Engineer%20%7C%20System%20Architect%20%7C%20Open%20Source%20Advocate&descAlignY=55&descSize=18" width="100%"/>
+  
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&random=false&width=600&lines=Building+Production-Ready+SaaS+%F0%9F%9A%80;Clean+Code+%26+Architecture+Advocate+%E2%9A%A1;Full-Stack+Developer+%7C+Cloud+%26+DevOps+%F0%9F%92%BB;Privacy-First+Solutions+%F0%9F%94%90;Open+Source+Contributor+%F0%9F%8C%9F" alt="Typing SVG" />
+</div>
 
-![Banner](https://github.com/CodeWithBotinaOficial/CodeWithBotinaOficial/blob/main/assets/banner.png)
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&random=false&width=600&lines=Full-Stack+Software+Engineer+%F0%9F%92%BB;System+Architecture+%26+Design+%F0%9F%8F%97%EF%B8%8F;Building+Production-Ready+SaaS+%F0%9F%9A%80;Clean+Code+Advocate+%E2%9A%A1" alt="Typing SVG" />
-
-[![Profile Views](https://komarev.com/ghpvc/?username=CodeWithBotinaOficial&color=00D4FF&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/CodeWithBotinaOficial)
-[![YouTube Subscribers](https://img.shields.io/youtube/channel/subscribers/UC2fUxCTj73uiFlz06bznJbg?style=for-the-badge&logo=youtube&logoColor=white&color=FF0000&label=SUBSCRIBERS)](https://www.youtube.com/@CodeWithBotina)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/codewithbotinaoficial)
-
+<!-- Badges -->
+<div align="center">
+  
+  [![Profile Views](https://komarev.com/ghpvc/?username=CodeWithBotinaOficial&color=00D4FF&style=for-the-badge&label=VISITORS)](https://github.com/CodeWithBotinaOficial)
+  [![YouTube](https://img.shields.io/youtube/channel/subscribers/UC2fUxCTj73uiFlz06bznJbg?style=for-the-badge&logo=youtube&logoColor=white&color=FF0000&label=SUBSCRIBERS)](https://www.youtube.com/@CodeWithBotina)
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/codewithbotinaoficial)
+  [![Portfolio](https://img.shields.io/badge/Portfolio-Live-00D4FF?style=for-the-badge&logo=google-chrome&logoColor=white)](https://portfolio.codewithbotina.com)
+  [![Blog](https://img.shields.io/badge/Blog-Read-FF6B35?style=for-the-badge&logo=hashnode&logoColor=white)](https://blog.codewithbotina.com)
+  
 </div>
 
 ---
 
-## <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="40"> **About Me**
+## <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="35"> **About Me**
 
-Computer Science student and passionate software engineer with a focus on **building scalable systems** and **clean, maintainable code**. Currently developing **InventaOne**, a SaaS inventory management platform for small and medium businesses.
-
-```javascript
+```typescript
 const botina = {
+    name: "Diego Botina",
+    role: "Software Engineer & System Architect",
     location: "Buga, Colombia 🇨🇴",
-    education: "Commercial Software Engineering with a concentration in {Design and Architecture} @ Jala University",
-    currently: "Building InventaOne - Inventory Management SaaS",
-    interests: ["System Architecture", "Clean Code", "DevOps", "Tech Education"],
-    learning: ["Cloud Architecture", "Microservices", "DevOps Practices"],
-    funFact: "I believe software should inspire confidence in users and pride in developers"
+    education: "Commercial Software Engineering @ Jala University",
+    
+    currentFocus: {
+        primary: "InventaOne - Inventory Management SaaS",
+        learning: ["Cloud Architecture", "Microservices", "Kubernetes"],
+        exploring: ["Privacy-First Technologies", "WebRTC", "Tor Network"]
+    },
+    
+    philosophy: "Software should inspire confidence in users and pride in developers",
+    
+    reachMe: "codewithbotina.team@outlook.com"
 };
 ```
 
+I specialize in building **scalable systems** with **clean architecture**, focusing on production-ready solutions that combine robust backend infrastructure with intuitive user experiences. Currently transitioning from academic excellence to enterprise-grade software development.
+
 ---
 
-## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="40"> **Tech Stack & Expertise**
+## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="35"> **Tech Arsenal**
 
 <div align="center">
 
-### 💻 **Languages**
+### **Languages & Core**
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-### 🛠️ **Frameworks & Tools**
+### **Frontend & Desktop**
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Avalonia UI](https://img.shields.io/badge/Avalonia-8B00FF?style=for-the-badge&logo=.net&logoColor=white)
 ![Qt6](https://img.shields.io/badge/Qt6-41CD52?style=for-the-badge&logo=qt&logoColor=white)
 ![JavaFX](https://img.shields.io/badge/JavaFX-007396?style=for-the-badge&logo=java&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
-### 🏗️ **Development Practices**
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+### **Backend & Cloud**
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Deno](https://img.shields.io/badge/Deno-000000?style=for-the-badge&logo=deno&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+### **Architecture & Practices**
+![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-00C851?style=for-the-badge)
+![SOLID](https://img.shields.io/badge/SOLID-FF6B35?style=for-the-badge)
+![MVVM](https://img.shields.io/badge/MVVM-007ACC?style=for-the-badge)
+![Microservices](https://img.shields.io/badge/Microservices-FF6B6B?style=for-the-badge)
 ![CI/CD](https://img.shields.io/badge/CI%2FCD-239120?style=for-the-badge&logo=githubactions&logoColor=white)
 
-### 📐 **Architecture & Patterns**
-![SOLID](https://img.shields.io/badge/SOLID-FF6B35?style=for-the-badge)
-![Design Patterns](https://img.shields.io/badge/Design_Patterns-4A90E2?style=for-the-badge)
-![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-00C851?style=for-the-badge)
-![MVC](https://img.shields.io/badge/MVC-FF9800?style=for-the-badge)
-
 </div>
 
 ---
 
-## <img src="https://media.giphy.com/media/j2pOGeGYKe2xCCKwfi/giphy.gif" width="40"> **Current Focus: InventaOne**
+## <img src="https://media.giphy.com/media/j2pOGeGYKe2xCCKwfi/giphy.gif" width="35"> **Featured Projects**
 
-<div align="center">
-
-### 🎯 **Building the Future of Inventory Management**
-
-[![InventaOne](https://img.shields.io/badge/InventaOne-SaaS_Platform-00D4FF?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTIwIDdIMTVWNEMxNSAyLjkgMTQuMSAyIDEzIDJIOUMyLjkgMiAyLjkyIDMuODkgMi45IDRDM1YgMy45MSAzLjEgNCIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIi8+Cjwvc3ZnPgo=)](https://github.com/inventaone)
-
-</div>
-
-**InventaOne** is a comprehensive SaaS platform designed to revolutionize inventory management for small and medium-sized businesses. This project represents my transition from academic projects to production-ready enterprise software.
-
-**🔧 Technical Highlights:**
-- **Architecture:** Microservices-based architecture with clear separation of concerns
-- **Stack:** Modern web technologies with scalable backend infrastructure
-- **Features:** Real-time inventory tracking, multi-user management, analytics dashboard, reporting
-- **Focus:** Performance optimization, security best practices, and user experience
-
-**📊 Project Status:** *Active Development - Beta Phase*
-
----
-
-## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="40"> **Featured Projects**
-
-### 🔬 **Personal Projects**
+### <img src="https://img.shields.io/badge/🚀-SaaS%20%26%20Enterprise-00D4FF?style=flat-square" /> **Enterprise & SaaS**
 
 <table>
 <tr>
 <td width="50%">
 
-#### 🧮 [CalcPlusPlus](https://github.com/CodeWithBotinaOficial/CalcPlusPlus)
-**Modern Scientific Calculator**
-- Built with C++17 & Qt6
-- SQLite-based history tracking
-- Professional GUI with dark theme
-- Automated releases via GitHub Actions
+#### 🏭 [InventaOne](https://github.com/inventaone) *(In Development)*
+**Enterprise Inventory Management SaaS**
+- Microservices architecture with clear separation of concerns
+- Real-time inventory tracking & analytics dashboard
+- Multi-tenant user management with role-based access
+- Cloud-native deployment ready
 
-**Tech:** `C++` `Qt6` `SQLite` `CMake`
+**Stack:** `Microservices` `React` `Node.js` `PostgreSQL` `Docker`
 
 </td>
 <td width="50%">
 
-#### ✅ [TaskForge](https://github.com/CodeWithBotinaOficial/TaskForge)
-**Team Task Management System**
-- Desktop application with JavaFX
-- Team collaboration features
-- Role-based access control
-- Real-time notifications
+#### 💬 [AetherChat](https://github.com/CodeWithBotinaOficial/aetherchat)
+**Decentralized P2P Communication Platform**
+- WebRTC-powered real-time messaging without central servers
+- End-to-end encryption for maximum privacy
+- No personal data leaves user devices
+- Direct browser-to-browser communication
 
-**Tech:** `Java` `JavaFX` `SQLite` `Maven`
+**Stack:** `WebRTC` `JavaScript` `Node.js` `Cryptography`
 
 </td>
 </tr>
+</table>
+
+### <img src="https://img.shields.io/badge/🌐-Web%20%26%20Cloud-FF6B35?style=flat-square" /> **Web Platforms**
+
+<table>
 <tr>
 <td width="50%">
 
-#### 🎵 [Audio Enhancer](https://github.com/CodeWithBotinaOficial/audio_enhancer)
-**Audio Processing Tool**
-- Real-time audio enhancement
-- Multiple filter algorithms
-- Professional audio processing
+#### 📝 [CodeWithBotina Blog](https://github.com/CodeWithBotinaOficial/codewithbotina-blog)
+**High-Performance Static Blog**
+- Blazing-fast Astro + Fresh (Deno) architecture
+- Deployed on Cloudflare Pages for global edge caching
+- Supabase backend for dynamic content
+- Optimized for Core Web Vitals
 
-**Tech:** `Python` `Audio Processing`
+**Stack:** `Astro` `Fresh` `Deno` `Supabase` `TypeScript`
 
 </td>
 <td width="50%">
 
 #### 🎨 [ChromaLab](https://github.com/CodeWithBotinaOficial/ChromaLab)
-**Color Theory & Design Tool**
-- Interactive color experimentation
-- Design system utilities
-- Visual learning platform
+**Professional Web-Based Image Editor**
+- Advanced image manipulation with React & TypeScript
+- Real-time filter algorithms & color adjustments
+- Professional-grade UI/UX with dark theme
+- Canvas-based processing engine
 
-**Tech:** `JavaScript` `Web APIs`
+**Stack:** `React` `TypeScript` `WebGL` `Canvas API`
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+#### 🎨 [DoodleSpace](https://github.com/CodeWithBotinaOficial/DoodleSpace)
+**Collaborative Whiteboard Platform**
+- Real-time canvas drawing with Konva.js
+- Responsive React + Vite + Tailwind architecture
+- Inline text editing & true eraser functionality
+- Grid overlay & drawing persistence
+
+**Stack:** `React` `Vite` `Konva.js` `Tailwind CSS` `PWA`
+
+</td>
+<td width="50%">
+
+#### 🧅 [OnionForge](https://github.com/CodeWithBotinaOficial/onion-forge)
+**Privacy-First Tor Network Initiative**
+- Demonstrating legal/educational use of .onion services
+- Challenging stigma around hidden services
+- Privacy-focused web hosting toolkit
+- Educational resources for anonymous publishing
+
+**Stack:** `Tor` `Privacy Tech` `Web Security` `JavaScript`
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+#### 💼 [Portfolio](https://github.com/CodeWithBotinaOficial/portfolio-codewithbotina)
+**Personal Developer Portfolio**
+- Modern TypeScript-based showcase
+- Live at portfolio.codewithbotina.com
+- Responsive design with smooth animations
+- Project showcase & skill visualization
+
+**Stack:** `TypeScript` `React` `Modern CSS` `CI/CD`
+
+</td>
+<td width="50%">
+
+#### 🌐 [HelloWorld Subdomain](https://github.com/CodeWithBotinaOficial/helloworld-subdomain)
+**Professional Landing Demo**
+- Clean, minimalist presentation page
+- Deployed on custom subdomain infrastructure
+- HTML5 semantic markup & accessibility focused
+
+**Stack:** `HTML5` `CSS3` `Responsive Design`
 
 </td>
 </tr>
 </table>
 
-### 🎓 **Academic Capstone Projects @ Jala University**
+### <img src="https://img.shields.io/badge/💻-Desktop%20%26%20Native-007ACC?style=flat-square" /> **Desktop Applications**
 
 <table>
 <tr>
 <td width="50%">
 
-#### 🛰️ [TopoVision](https://github.com/JalaU-Capstones/topovision)
-**3D Topographic Analysis System**
-- Real-time terrain visualization
-- Computer vision with OpenCV
-- Calculus-based gradient computation
-- Published on PyPI
+#### 🧮 [AetherCalc](https://github.com/CodeWithBotinaOficial/AetherCalc)
+**Cross-Platform Modern Calculator**
+- Built with Avalonia UI & .NET 10
+- MVVM pattern with service-oriented architecture
+- High-performance computation engine
+- Professional dark theme UI
 
-**Tech:** `Python` `OpenCV` `NumPy` `Matplotlib`
-**Role:** Technical Lead & System Architect
-
-</td>
-<td width="50%">
-
-#### 💳 [Credit Card Module](https://github.com/JalaU-Capstones/credit-card-module)
-**Financial Benefits Tracker**
-- Credit card benefit tracking
-- Smart recommendation engine
-- Data-driven insights
-
-**Tech:** `Java` `SQLite` `JavaFX`
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-#### 📝 [NotoFlow](https://github.com/JalaU-Capstones/NotoFlow)
-**Intelligent Note-Taking System**
-- Advanced note organization
-- Tag-based categorization
-- Search and filter capabilities
-
-**Tech:** `Java` `JavaFX` `SQLite`
+**Stack:** `C#` `.NET 10` `Avalonia UI` `MVVM`
 
 </td>
 <td width="50%">
 
-#### 🎓 [UniTutor](https://github.com/JalaU-Capstones/unitutor)
-**Academic Tutoring Platform**
-- Student-tutor matching system
-- Session scheduling
-- Progress tracking
+#### 🧮 [CalcPlusPlus](https://github.com/CodeWithBotinaOficial/CalcPlusPlus)
+**Scientific Calculator with Qt6**
+- C++17 high-performance engine
+- SQLite persistent history tracking
+- Professional GUI with custom dark theme
+- Automated GitHub Actions releases
 
-**Tech:** `Java` `Database Design`
+**Stack:** `C++17` `Qt6` `SQLite` `CMake`
 
 </td>
 </tr>
 <tr>
 <td width="50%">
 
-#### 🎮 [Gravity Shift](https://github.com/JalaU-Capstones/gravity-shift)
-**Physics-Based Puzzle Game**
-- Custom physics engine
-- Progressive difficulty levels
-- Engaging gameplay mechanics
+#### ✅ [TaskForge](https://github.com/CodeWithBotinaOficial/TaskForge)
+**Team Task Management System**
+- JavaFX desktop application with SQLite
+- Real-time team collaboration features
+- Role-based access control (RBAC)
+- Notification system for task assignments
 
-**Tech:** `Java` `Game Development`
+**Stack:** `Java` `JavaFX` `SQLite` `Maven`
 
 </td>
 <td width="50%">
 
-#### 🐍 [Snake Lineal](https://github.com/JalaU-Capstones/snake-lineal)
-**Classic Game Reimagined**
-- Modern twist on classic Snake
-- Clean architecture
-- Smooth animations
+#### 🔊 [Audio Enhancer](https://github.com/CodeWithBotinaOficial/audio_enhancer)
+**Professional Audio Processing Toolkit**
+- Real-time audio enhancement algorithms
+- Multiple filter implementations (EQ, Noise Reduction)
+- Production-grade Python audio pipeline
+- CLI and GUI interfaces
 
-**Tech:** `Java` `JavaFX`
+**Stack:** `Python` `Audio Processing` `DSP` `FFmpeg`
 
 </td>
 </tr>
 </table>
 
-**View More:** [March of the Legion](https://github.com/JalaU-Capstones/march-of-the-Legion) | [Game of Life](https://github.com/JalaU-Capstones/GameOfLife)
+### <img src="https://img.shields.io/badge/🛠️-DevOps%20%26%20Tools-00C851?style=flat-square" /> **DevOps & Infrastructure**
 
----
-
-## <img src="https://media.giphy.com/media/zOvBKUUEERdNm/giphy.gif" width="40"> **Organizations & Collaborative Work**
-
-<table align="center">
+<table>
 <tr>
-<td align="center" width="33%">
+<td width="50%">
 
-### 🔬 **[JalaU-Labs](https://github.com/JalaU-Labs)**
-![Labs](https://img.shields.io/badge/Focus-Core_CS_Fundamentals-blue?style=for-the-badge)
+#### ⛏️ [Minecraft Bedrock Server](https://github.com/CodeWithBotinaOficial/minecraft-bedrock-server)
+**Containerized Game Server**
+- Docker-based portable deployment
+- Playit.gg integration for free internet exposure
+- Production-ready server configuration
+- Automated backup & management scripts
 
-**Academic Coursework Repository**
-- Data Structures & Algorithms
-- Database Design & Architecture
-- Object-Oriented Programming
-- Software Engineering Principles
-
-*Hands-on labs from Programming II, Database II, and other core CS courses*
+**Stack:** `Docker` `Shell Scripting` `Networking` `Gaming`
 
 </td>
-<td align="center" width="33%">
+<td width="50%">
 
-### 🎓 **[JalaU-Capstones](https://github.com/JalaU-Capstones)**
-![Capstones](https://img.shields.io/badge/Focus-End_to_End_Projects-green?style=for-the-badge)
+#### 💬 [WhatsApp Bot Colombiano](https://github.com/CodeWithBotinaOficial/whatsapp-bot-colombiano)
+**Conversational AI Bot**
+- Python-based WhatsApp automation
+- Twilio API integration
+- Docker containerized for zero local dependencies
+- Colombian personality & localizations
 
-**Capstone Project Portfolio**
-- Full-stack applications
-- Team collaboration
-- Real-world problem solving
-- Applied knowledge showcase
-
-*8+ complete capstone projects demonstrating practical skills*
-
-</td>
-<td align="center" width="33%">
-
-### 🧪 **[CodeAlchemy-Labs](https://github.com/CodeAlchemy-Labs)**
-![Experiments](https://img.shields.io/badge/Focus-Tech_Experimentation-orange?style=for-the-badge)
-
-**Technology Playground**
-- Legacy tech exploration (COBOL)
-- Emerging tech testing
-- Polyglot programming
-- Rapid prototyping
-
-*Experiments with diverse technologies from classic to cutting-edge*
+**Stack:** `Python` `Twilio` `Docker` `Ngrok` `NLP`
 
 </td>
 </tr>
@@ -278,119 +285,100 @@ const botina = {
 
 ---
 
-## <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="40"> **Development Workflow**
+## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="35"> **Organizations & Ecosystem**
 
-```mermaid
-graph LR
-    A[Requirements] --> B[Architecture Design]
-    B --> C[Clean Code Implementation]
-    C --> D[Testing & QA]
-    D --> E[CI/CD Pipeline]
-    E --> F[Production Deployment]
-    F --> G[Monitoring & Iteration]
-    G --> A
-```
+<div align="center">
 
-**My Approach:**
-- 📐 **Architecture First:** Design scalable, maintainable systems from the start
-- ✨ **Clean Code:** Following SOLID principles and design patterns
-- 🧪 **Test-Driven:** Comprehensive testing for reliability
-- 🔄 **Continuous Integration:** Automated workflows and deployments
-- 📚 **Documentation:** Clear, comprehensive project documentation
-- 🤝 **Collaboration:** GitHub Flow for team projects
+| 🔬 [JalaU-Labs](https://github.com/JalaU-Labs) | 🎓 [JalaU-Capstones](https://github.com/JalaU-Capstones) | 🧪 [CodeAlchemy-Labs](https://github.com/CodeAlchemy-Labs) |
+|:---:|:---:|:---:|
+| **Academic Excellence** | **Capstone Portfolio** | **R&D Laboratory** |
+| Core CS fundamentals, Data Structures, Algorithms | 8+ end-to-end projects, Team collaboration | Emerging tech, Legacy systems, Rapid prototyping |
+
+</div>
+
+**Notable Academic Projects:**
+- 🛰️ **TopoVision** - 3D Topographic Analysis with OpenCV & Computer Vision
+- 💳 **Credit Card Module** - Financial benefits tracking system
+- 📝 **NotoFlow** - Intelligent note-taking with advanced organization
+- 🎓 **UniTutor** - Academic tutoring platform with scheduling
 
 ---
 
-## <img src="https://media.giphy.com/media/jp8lWlBjGahPFAljBa/giphy.gif" width="40"> **Content Creation**
+## <img src="https://media.giphy.com/media/jp8lWlBjGahPFAljBa/giphy.gif" width="35"> **Content & Community**
 
 <div align="center">
 
 ### 📺 **[@CodeWithBotina on YouTube](https://www.youtube.com/@CodeWithBotina)**
 
-![YouTube](https://img.shields.io/badge/Content-Programming_Education-red?style=for-the-badge&logo=youtube)
-![Goal](https://img.shields.io/youtube/channel/subscribers/UC2fUxCTj73uiFlz06bznJbg?style=for-the-badge&logo=youtube&logoColor=white&color=FF0000&label=SUBSCRIBERS)
+Educating the Spanish-speaking developer community on complex computer science concepts made accessible.
 
-**🎬 Featured Series:**
-- 🖥️ **Operating Systems Explained** - Understanding the brain of technology
-- ⚙️ **Compiler vs Interpreter** - How code becomes execution
-- 📜 **History of Programming Languages** - Secret origins and evolution
-- 🚀 **Developer's Journey** - Introduction to the world of development
-
-*Making complex computer science concepts accessible to everyone*
+**Featured Series:**
+- 🖥️ **Operating Systems Explained** - Deep dives into OS internals
+- ⚙️ **Compiler vs Interpreter** - Understanding code execution
+- 📜 **History of Programming Languages** - Evolution and impact
+- 🚀 **Developer's Journey** - Career growth & best practices
 
 </div>
 
 ---
 
-## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="40"> **GitHub Activity**
+## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="35"> **Development Philosophy**
 
 <div align="center">
 
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=CodeWithBotinaOficial&theme=tokyo-night&hide_border=true&area=true)
+> ### *"Architecture is not about perfection, but about intentional trade-offs that stand the test of time."*
 
-### 🔥 **Contribution Streak**
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=CodeWithBotinaOficial&theme=tokyonight&hide_border=true)
+**My Engineering Principles:**
+- 🎯 **Architecture First** - Design for scale from day one
+- ✨ **Clean Code** - SOLID principles, DRY, KISS
+- 🔒 **Privacy by Design** - Security isn't an afterthought
+- 🧪 **Test-Driven** - Reliability through comprehensive testing
+- 📚 **Documentation** - Code should tell a story
+- 🔄 **CI/CD** - Automated quality gates & deployment
+
+</div>
+
+---
+
+## <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="35"> **GitHub Analytics**
+
+<div align="center">
+
+![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=CodeWithBotinaOficial&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity)
 
 <table>
 <tr>
-<td>
+<td width="50%">
 
-![Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=CodeWithBotinaOficial&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
+![Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=CodeWithBotinaOficial&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true)
 
 </td>
-<td>
+<td width="50%">
 
-![Top Languages](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=CodeWithBotinaOficial&layout=compact&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=CodeWithBotinaOficial&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
 
 </td>
 </tr>
 </table>
 
-</div>
-
----
-
-## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="40"> **Let's Connect!**
-
-<div align="center">
-
-[![YouTube](https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@CodeWithBotina)
-[![TikTok](https://img.shields.io/badge/TikTok-Follow-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@codewithbotina)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CodeWithBotinaOficial)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:codewithbotina.team@outlook.com)
-
-### 💼 **Open to Collaboration**
-I'm always interested in innovative projects, open-source contributions, and opportunities to learn and grow as a software engineer.
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=CodeWithBotinaOficial&theme=tokyonight&hide_border=true&fire=FF6B35)
 
 </div>
 
 ---
 
-## <img src="https://media.giphy.com/media/jp8lWlBjGahPFAljBa/giphy.gif" width="40"> **Core Philosophy**
+## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="35"> **Let's Build Together**
 
 <div align="center">
 
-> ### *"Software should not only run — it should inspire confidence in the user and pride in the developer."*
-> 
-> **Building systems that stand the test of time through:**
-> - 🎯 **Clear Architecture** - Organized, scalable designs
-> - ✨ **Clean Code** - Readable, maintainable implementations  
-> - 🧪 **Rigorous Testing** - Reliable, bug-free experiences
-> - 📚 **Comprehensive Documentation** - Knowledge sharing for the future
-> - 🚀 **Continuous Improvement** - Always learning, always evolving
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:codewithbotina.team@outlook.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/codewithbotinaoficial)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@CodeWithBotina)
+[![TikTok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@codewithbotina)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CodeWithBotinaOficial)
 
-</div>
-
----
-
-## 📊 **Quick Stats**
-
-<div align="center">
-
-![](https://img.shields.io/badge/Experience-2+_Years-blue?style=flat-square)
-![](https://img.shields.io/badge/Projects-15+_Completed-green?style=flat-square)
-![](https://img.shields.io/badge/Languages-5+_Proficient-orange?style=flat-square)
-![](https://img.shields.io/badge/Status-Building_SaaS-red?style=flat-square)
+### 💼 **Open for Collaboration**
+Innovative SaaS projects • Open Source contributions • Privacy-first solutions • Educational content
 
 </div>
 
@@ -398,10 +386,10 @@ I'm always interested in innovative projects, open-source contributions, and opp
 
 <div align="center">
 
-### 🌟 **Thank you for visiting!**
+### 🌟 **Thanks for stopping by!**
 
-*Let's build something amazing together.*
+*Clean code. Solid architecture. Real impact.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0077B5,50:00D4FF,100:0099CC&height=100&section=footer" width="100%"/>
 
 </div>
