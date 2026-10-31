@@ -9,7 +9,7 @@
 <div align="center">
   
   [![Profile Views](https://komarev.com/ghpvc/?username=CodeWithBotinaOficial&color=00D4FF&style=for-the-badge&label=VISITORS)](https://github.com/CodeWithBotinaOficial)
-  [![YouTube](https://img.shields.io/youtube/channel/subscribers/UC2fUxCTj73uiFlz06bznJbg?style=for-the-badge&logo=youtube&logoColor=white&color=FF0000&label=SUBSCRIBERS)](https://www.youtube.com/@CodeWithBotina)
+  [![YouTube](https://img.shields.io/badge/YouTube-%40CodeWithBotina-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@CodeWithBotina)
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/codewithbotinaoficial)
   [![Portfolio](https://img.shields.io/badge/Portfolio-Live-00D4FF?style=for-the-badge&logo=google-chrome&logoColor=white)](https://portfolio.codewithbotina.com)
   [![Blog](https://img.shields.io/badge/Blog-Read-FF6B35?style=for-the-badge&logo=hashnode&logoColor=white)](https://blog.codewithbotina.com)
@@ -82,205 +82,52 @@ I specialize in building **scalable systems** with **clean architecture**, focus
 
 ## <img src="https://media.giphy.com/media/j2pOGeGYKe2xCCKwfi/giphy.gif" width="35"> **Featured Projects**
 
-### <img src="https://img.shields.io/badge/🚀-SaaS%20%26%20Enterprise-00D4FF?style=flat-square" /> **Enterprise & SaaS**
+Repository titles and descriptions below are taken from each repository's README. All 16 public repositories are included; the fork is included because it has a substantive README.
+
+### AI & Research
 
 <table>
-<tr>
-<td width="50%">
-
-#### 🏭 [InventaOne](https://github.com/inventaone) *(In Development)*
-**Enterprise Inventory Management SaaS**
-- Microservices architecture with clear separation of concerns
-- Real-time inventory tracking & analytics dashboard
-- Multi-tenant user management with role-based access
-- Cloud-native deployment ready
-
-**Stack:** `Microservices` `React` `Node.js` `PostgreSQL` `Docker`
-
-</td>
-<td width="50%">
-
-#### 💬 [AetherChat](https://github.com/CodeWithBotinaOficial/aetherchat)
-**Decentralized P2P Communication Platform**
-- WebRTC-powered real-time messaging without central servers
-- End-to-end encryption for maximum privacy
-- No personal data leaves user devices
-- Direct browser-to-browser communication
-
-**Stack:** `WebRTC` `JavaScript` `Node.js` `Cryptography`
-
-</td>
-</tr>
+<tr><th>Repository</th><th>Description</th></tr>
+<tr><td><a href="https://github.com/CodeWithBotinaOficial/atlas-chat-learning">Atlas: A Tiny Transformer Chatbot</a></td><td>Atlas is a conversational AI designed to learn and adapt through interaction. This version of Atlas features an <strong>enhanced Transformer model built from scratch using only NumPy</strong>, demonstrating online learning capabilities with advanced generation strategies and conversational memory.</td></tr>
 </table>
 
-### <img src="https://img.shields.io/badge/🌐-Web%20%26%20Cloud-FF6B35?style=flat-square" /> **Web Platforms**
+### Web & Creative Applications
 
 <table>
-<tr>
-<td width="50%">
-
-#### 📝 [CodeWithBotina Blog](https://github.com/CodeWithBotinaOficial/codewithbotina-blog)
-**High-Performance Static Blog**
-- Blazing-fast Astro + Fresh (Deno) architecture
-- Deployed on Cloudflare Pages for global edge caching
-- Supabase backend for dynamic content
-- Optimized for Core Web Vitals
-
-**Stack:** `Astro` `Fresh` `Deno` `Supabase` `TypeScript`
-
-</td>
-<td width="50%">
-
-#### 🎨 [ChromaLab](https://github.com/CodeWithBotinaOficial/ChromaLab)
-**Professional Web-Based Image Editor**
-- Advanced image manipulation with React & TypeScript
-- Real-time filter algorithms & color adjustments
-- Professional-grade UI/UX with dark theme
-- Canvas-based processing engine
-
-**Stack:** `React` `TypeScript` `WebGL` `Canvas API`
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-#### 🎨 [DoodleSpace](https://github.com/CodeWithBotinaOficial/DoodleSpace)
-**Collaborative Whiteboard Platform**
-- Real-time canvas drawing with Konva.js
-- Responsive React + Vite + Tailwind architecture
-- Inline text editing & true eraser functionality
-- Grid overlay & drawing persistence
-
-**Stack:** `React` `Vite` `Konva.js` `Tailwind CSS` `PWA`
-
-</td>
-<td width="50%">
-
-#### 🧅 [OnionForge](https://github.com/CodeWithBotinaOficial/onion-forge)
-**Privacy-First Tor Network Initiative**
-- Demonstrating legal/educational use of .onion services
-- Challenging stigma around hidden services
-- Privacy-focused web hosting toolkit
-- Educational resources for anonymous publishing
-
-**Stack:** `Tor` `Privacy Tech` `Web Security` `JavaScript`
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-#### 💼 [Portfolio](https://github.com/CodeWithBotinaOficial/portfolio-codewithbotina)
-**Personal Developer Portfolio**
-- Modern TypeScript-based showcase
-- Live at portfolio.codewithbotina.com
-- Responsive design with smooth animations
-- Project showcase & skill visualization
-
-**Stack:** `TypeScript` `React` `Modern CSS` `CI/CD`
-
-</td>
-<td width="50%">
-
-#### 🌐 [HelloWorld Subdomain](https://github.com/CodeWithBotinaOficial/helloworld-subdomain)
-**Professional Landing Demo**
-- Clean, minimalist presentation page
-- Deployed on custom subdomain infrastructure
-- HTML5 semantic markup & accessibility focused
-
-**Stack:** `HTML5` `CSS3` `Responsive Design`
-
-</td>
-</tr>
+<tr><th>Repository</th><th>Description</th></tr>
+<tr><td><a href="https://github.com/CodeWithBotinaOficial/aetherchat">AetherChat</a></td><td>A decentralized, peer-to-peer chat platform built entirely in the browser — no servers, no tracking, no compromise.</td></tr>
+<tr><td><a href="https://github.com/CodeWithBotinaOficial/ChromaLab">🎨 ChromaLab</a></td><td><strong>ChromaLab</strong> is a next-generation, feature-rich <strong>image editor</strong> built with <strong>React + TypeScript</strong>. It combines professional editing tools (crop, rotate, filters, adjustments) with creative freedom (text overlays, stickers, freehand drawing, meme templates).</td></tr>
+<tr><td><a href="https://github.com/CodeWithBotinaOficial/codewithbotina-blog">CodeWithBotina Blog</a></td><td>A production-grade bilingual blog built with Astro, Fresh (Deno), Supabase, and deployed on Cloudflare Pages.</td></tr>
+<tr><td><a href="https://github.com/CodeWithBotinaOficial/DoodleSpace">DoodleSpace</a></td><td>DoodleSpace is a responsive canvas-based whiteboard built with <strong>React + Vite + Tailwind + Konva</strong>. This refactor focuses on professional UI, responsive layout, inline text editing, true eraser, grid overlay, and persistence.</td></tr>
+<tr><td><a href="https://github.com/CodeWithBotinaOficial/helloworld-subdomain">Hello World - CodeWithBotina</a></td><td>A professional, lightweight, and SEO-optimized Hello World subdomain demo.</td></tr>
+<tr><td><a href="https://github.com/CodeWithBotinaOficial/onion-forge">🧅 OnionForge: Legitimate .onion Web Platform</a></td><td><strong>OnionForge</strong> is an open-source initiative that challenges the stigma surrounding Tor's <code>.onion</code> network. We demonstrate that hidden services can host <strong>legal, educational, and privacy-focused content</strong>—not just illicit activities. This project provides a complete, production-ready template for students, educators, and enthusiasts to publish static websites <strong>anonymously, freely, and securely</strong> without domain costs or hosting fees.</td></tr>
+<tr><td><a href="https://github.com/CodeWithBotinaOficial/portfolio-codewithbotina">Portafolio CodeWithBotina</a></td><td>¡Bienvenido a mi portafolio personal! Este proyecto muestra mis habilidades y experiencia como desarrollador de software. Aquí encontrarás información sobre mí, los proyectos en los que he trabajado y las tecnologías que domino.</td></tr>
 </table>
 
-### <img src="https://img.shields.io/badge/💻-Desktop%20%26%20Native-007ACC?style=flat-square" /> **Desktop Applications**
+### Desktop & Productivity
 
 <table>
-<tr>
-<td width="50%">
-
-#### 🧮 [AetherCalc](https://github.com/CodeWithBotinaOficial/AetherCalc)
-**Cross-Platform Modern Calculator**
-- Built with Avalonia UI & .NET 10
-- MVVM pattern with service-oriented architecture
-- High-performance computation engine
-- Professional dark theme UI
-
-**Stack:** `C#` `.NET 10` `Avalonia UI` `MVVM`
-
-</td>
-<td width="50%">
-
-#### 🧮 [CalcPlusPlus](https://github.com/CodeWithBotinaOficial/CalcPlusPlus)
-**Scientific Calculator with Qt6**
-- C++17 high-performance engine
-- SQLite persistent history tracking
-- Professional GUI with custom dark theme
-- Automated GitHub Actions releases
-
-**Stack:** `C++17` `Qt6` `SQLite` `CMake`
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-#### ✅ [TaskForge](https://github.com/CodeWithBotinaOficial/TaskForge)
-**Team Task Management System**
-- JavaFX desktop application with SQLite
-- Real-time team collaboration features
-- Role-based access control (RBAC)
-- Notification system for task assignments
-
-**Stack:** `Java` `JavaFX` `SQLite` `Maven`
-
-</td>
-<td width="50%">
-
-#### 🔊 [Audio Enhancer](https://github.com/CodeWithBotinaOficial/audio_enhancer)
-**Professional Audio Processing Toolkit**
-- Real-time audio enhancement algorithms
-- Multiple filter implementations (EQ, Noise Reduction)
-- Production-grade Python audio pipeline
-- CLI and GUI interfaces
-
-**Stack:** `Python` `Audio Processing` `DSP` `FFmpeg`
-
-</td>
-</tr>
+<tr><th>Repository</th><th>Description</th></tr>
+<tr><td><a href="https://github.com/CodeWithBotinaOficial/AetherCalc">AetherCalc</a></td><td><strong>AetherCalc</strong> is a modern, lightweight, and professional cross-platform calculator built with .NET 10 and Avalonia UI. It offers a sleek dark interface and high-precision calculations.</td></tr>
+<tr><td><a href="https://github.com/CodeWithBotinaOficial/CalcPlusPlus">CalcPlusPlus - A Modern Qt6 C++ Scientific Calculator</a></td><td>CalcPlusPlus is a professional, modern, and intuitive scientific calculator application developed using C++17 and the Qt6 framework. Designed for Linux (Ubuntu 22.04+), it offers a clean user interface, responsive layout, and persistent calculation history, making it a reliable tool for both basic and advanced mathematical operations.</td></tr>
+<tr><td><a href="https://github.com/CodeWithBotinaOficial/TaskForge">TaskForge</a></td><td>TaskForge is a desktop task management application built with JavaFX and SQLite. It allows users to manage personal tasks, collaborate within teams on projects, and receive notifications for important events like team invitations and task assignments.</td></tr>
+<tr><td><a href="https://github.com/CodeWithBotinaOficial/audio_enhancer">AudioEnhancer</a></td><td>A production-grade Python audio enhancement toolkit.</td></tr>
 </table>
 
-### <img src="https://img.shields.io/badge/🛠️-DevOps%20%26%20Tools-00C851?style=flat-square" /> **DevOps & Infrastructure**
+### Infrastructure & Tools
 
 <table>
-<tr>
-<td width="50%">
+<tr><th>Repository</th><th>Description</th></tr>
+<tr><td><a href="https://github.com/CodeWithBotinaOficial/minecraft-bedrock-server">🎮 Minecraft Bedrock Server - Docker Compose</a></td><td>A production-ready, portable Minecraft Bedrock Edition server using Docker, with <strong>Playit.gg</strong> for free internet exposure.</td></tr>
+<tr><td><a href="https://github.com/CodeWithBotinaOficial/whatsapp-bot-colombiano">🤖 WhatsApp Bot Colombiano "Deep" 🇨🇴</a></td><td>Un bot de WhatsApp con personalidad colombiana "chévere", construido con Python, Twilio, Docker y Ngrok, listo para ejecutarse localmente sin instalar nada en tu máquina.</td></tr>
+<tr><td><a href="https://github.com/CodeWithBotinaOficial/winget-pkgs">Windows Package Manager Community Repository</a></td><td>This repository contains the manifest files for the <strong>Windows Package Manager</strong> default source. You are highly encouraged to submit manifests for your favorite application.</td></tr>
+</table>
 
-#### ⛏️ [Minecraft Bedrock Server](https://github.com/CodeWithBotinaOficial/minecraft-bedrock-server)
-**Containerized Game Server**
-- Docker-based portable deployment
-- Playit.gg integration for free internet exposure
-- Production-ready server configuration
-- Automated backup & management scripts
+### Profile
 
-**Stack:** `Docker` `Shell Scripting` `Networking` `Gaming`
-
-</td>
-<td width="50%">
-
-#### 💬 [WhatsApp Bot Colombiano](https://github.com/CodeWithBotinaOficial/whatsapp-bot-colombiano)
-**Conversational AI Bot**
-- Python-based WhatsApp automation
-- Twilio API integration
-- Docker containerized for zero local dependencies
-- Colombian personality & localizations
-
-**Stack:** `Python` `Twilio` `Docker` `Ngrok` `NLP`
-
-</td>
-</tr>
+<table>
+<tr><th>Repository</th><th>Description</th></tr>
+<tr><td><a href="https://github.com/CodeWithBotinaOficial/CodeWithBotinaOficial">Code With Botina Oficial</a></td><td>I specialize in building <strong>scalable systems</strong> with <strong>clean architecture</strong>, focusing on production-ready solutions that combine robust backend infrastructure with intuitive user experiences. Currently transitioning from academic excellence to enterprise-grade software development.</td></tr>
 </table>
 
 ---
@@ -344,24 +191,17 @@ Educating the Spanish-speaking developer community on complex computer science c
 
 <div align="center">
 
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=CodeWithBotinaOficial&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity)
+GitHub API snapshot (2026-10-30):
 
 <table>
-<tr>
-<td width="50%">
-
-![Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=CodeWithBotinaOficial&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true)
-
-</td>
-<td width="50%">
-
-![Top Languages](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=CodeWithBotinaOficial&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
-
-</td>
-</tr>
+<tr><th>Public repositories</th><th>Stars</th><th>Forks</th></tr>
+<tr><td>16</td><td>3</td><td>0</td></tr>
 </table>
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=CodeWithBotinaOficial&theme=tokyonight&hide_border=true&fire=FF6B35)
+For current contribution activity and repository information, use GitHub's built-in views:
+
+- [Contribution activity and profile](https://github.com/CodeWithBotinaOficial)
+- [Public repositories](https://github.com/CodeWithBotinaOficial?tab=repositories)
 
 </div>
 
