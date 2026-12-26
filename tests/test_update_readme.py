@@ -74,9 +74,7 @@ def test_missing_featured_repositories_are_skipped(
 def test_api_description_is_escaped_for_html_and_markdown(
     repositories: list[dict[str, object]],
 ) -> None:
-    repositories[0]["description"] = (
-        "<script>alert('x')</script> [click](https://example.com)"
-    )
+    repositories[0]["description"] = "<script>alert('x')</script> [click](https://example.com)"
     filtered = filter_repositories(repositories)
     featured = render_featured_repositories(filtered)
     all_repositories = render_all_repositories(filtered)
