@@ -89,6 +89,11 @@ jobs:
           user: CodeWithBotinaOficial
           base: ""
           plugin_lines: yes
+          # Lines crashes on null authors from bot/deleted/unlinked commits.
+          # Remove this once upstream releases its null-safety fix.
+          plugin_lines_skipped: |
+            CodeWithBotinaOficial/codewithbotina-blog
+            CodeWithBotinaOficial/CodeWithBotinaOficial
           plugin_lines_history_limit: 1
           plugin_lines_repositories_limit: 4
           plugin_lines_sections: base
