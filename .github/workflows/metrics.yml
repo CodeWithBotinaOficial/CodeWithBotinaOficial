@@ -2,8 +2,9 @@
 name: Metrics
 
 on:
-  # Daily at 06:00 UTC is intentional to keep streaks and activity fresh.
-  schedule: [{cron: "0 6 * * *"}]
+  # Weekly at 06:00 UTC keeps streaks and activity fresh.
+  schedule:
+    - cron: "0 6 * * 1"  # Every Monday at 06:00 UTC
   workflow_dispatch:
   # Regenerate when the output or this workflow changes.
   push:
@@ -80,9 +81,7 @@ jobs:
           plugin_languages_sections: most-used
           plugin_languages_threshold: 0%
 
-      # The lines plugin still crashes on null authors from other commits.
-      # Re-enable it once upstream releases the null-safety fix.
-      # Keep the repositories plugin enabled independently.
+      # Feature selected repositories in the profile metrics.
       - name: Generate repository metrics
         uses: lowlighter/metrics@latest
         with:
@@ -91,6 +90,13 @@ jobs:
           user: CodeWithBotinaOficial
           base: ""
           plugin_repositories: yes
+          plugin_repositories_featured: |
+            CodeWithBotinaOficial/codewithbotina-blog
+            CodeWithBotinaOficial/portfolio-codewithbotina
+            CodeWithBotinaOficial/minecraft-bedrock-server
+            CodeWithBotinaOficial/audio_enhancer
+            CodeWithBotinaOficial/atlas-chat-learning
+            CodeWithBotinaOficial/aetherchat
           plugin_repositories_order: featured, pinned, starred, random
 
       # Render recent public activity with timestamps.
@@ -109,8 +115,8 @@ jobs:
           plugin_activity_visibility: all
           plugin_activity_timestamps: yes
 
-      # Render the current year's GitHub Skyline animation.
-      - name: Generate GitHub Skyline
+      # Work around the broken skyline.github.com service with GitHubCity.
+      - name: Generate GitHub City (Skyline workaround)
         uses: lowlighter/metrics@latest
         with:
           filename: metrics/skyline.svg
@@ -118,16 +124,19 @@ jobs:
           user: CodeWithBotinaOficial
           base: ""
           plugin_skyline: yes
+          plugin_skyline_year: current-year
           plugin_skyline_frames: 60
           plugin_skyline_quality: 0.5
-          plugin_skyline_year: current-year
-          plugin_skyline_compatibility: "no"
           plugin_skyline_settings: >-
-            {"url":"https://skyline.github.com/${login}/${year}",
-            "ready":"[...document.querySelectorAll('span')].map(span =>
-            span.innerText).includes('Share on Twitter')",
-            "wait":1,
-            "hide":"button, footer, a"}
+            {"url":
+            "https://honzaap.github.io/GithubCity?name=${login}&year=${year}",
+            "ready":
+            "[...document.querySelectorAll('.display-info span')].map(span =>
+            span.innerText).includes('${login}')",
+            "wait": 4,
+            "hide":
+            ".github-corner, .footer-link, .buttons-options,
+            .mobile-rotate, .display-info span:first-child"}
 
       # Commit generated files only when they differ; retain normal Git hooks.
       - name: Commit and push metrics
