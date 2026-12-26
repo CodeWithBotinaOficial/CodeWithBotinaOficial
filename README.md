@@ -1,19 +1,19 @@
 <!-- Banner with dynamic typing -->
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:0099CC,100:0077B5&height=200&section=header&text=Diego%20Botina&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Engineer%20%7C%20System%20Architect%20%7C%20Open%20Source%20Advocate&descAlignY=55&descSize=18" width="100%"/>
-  
+
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&random=false&width=600&lines=Building+Production-Ready+SaaS+%F0%9F%9A%80;Clean+Code+%26+Architecture+Advocate+%E2%9A%A1;Full-Stack+Developer+%7C+Cloud+%26+DevOps+%F0%9F%92%BB;Privacy-First+Solutions+%F0%9F%94%90;Open+Source+Contributor+%F0%9F%8C%9F" alt="Typing SVG" />
 </div>
 
 <!-- Badges -->
 <div align="center">
-  
+
   [![Profile Views](https://komarev.com/ghpvc/?username=CodeWithBotinaOficial&color=00D4FF&style=for-the-badge&label=VISITORS)](https://github.com/CodeWithBotinaOficial)
   [![YouTube](https://img.shields.io/badge/YouTube-%40CodeWithBotina-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@CodeWithBotina)
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/codewithbotinaoficial)
   [![Portfolio](https://img.shields.io/badge/Portfolio-Live-00D4FF?style=for-the-badge&logo=google-chrome&logoColor=white)](https://portfolio.codewithbotina.com)
   [![Blog](https://img.shields.io/badge/Blog-Read-FF6B35?style=for-the-badge&logo=hashnode&logoColor=white)](https://blog.codewithbotina.com)
-  
+
 </div>
 
 ---
@@ -26,15 +26,15 @@ const botina = {
     role: "Software Engineer & System Architect",
     location: "Buga, Colombia 🇨🇴",
     education: "Commercial Software Engineering @ Jala University",
-    
+
     currentFocus: {
         primary: "InventaOne - Inventory Management SaaS",
         learning: ["Cloud Architecture", "Microservices", "Kubernetes"],
         exploring: ["Privacy-First Technologies", "WebRTC", "Tor Network"]
     },
-    
+
     philosophy: "Software should inspire confidence in users and pride in developers",
-    
+
     reachMe: "codewithbotina.team@outlook.com"
 };
 ```
