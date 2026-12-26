@@ -160,4 +160,7 @@ jobs:
           git diff --cached --quiet && echo "No metrics changes" && exit 0
           git commit \
             -m "chore(metrics): update profile metrics [skip ci]"
+          # Rebase generated output if main advanced during rendering.
+          git fetch origin main
+          git rebase origin/main
           git push origin HEAD:main
