@@ -1,0 +1,144 @@
+---
+name: Metrics
+
+on:
+  # Daily at 06:00 UTC is intentional to keep streaks and activity fresh.
+  schedule: [{cron: "0 6 * * *"}]
+  workflow_dispatch:
+  # Regenerate when the output or this workflow changes.
+  push:
+    branches: [main]
+    paths:
+      - "metrics/**"
+      - ".github/workflows/metrics.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: metrics-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  github-metrics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      # Fetch full history for plugins that inspect repository activity.
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      # Ensure the output directory exists before the render actions run.
+      - name: Prepare metrics directory
+        run: mkdir -p metrics
+
+      # Render the terminal-style overview with profile metadata.
+      # Light mode is handled by CSS in the README.
+      - name: Generate base metrics
+        uses: lowlighter/metrics@latest
+        with:
+          filename: metrics/base.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: CodeWithBotinaOficial
+          template: terminal
+          base: header, activity, community, repositories, metadata
+          config_timezone: America/Bogota
+          config_display: columns
+          config_animations: yes
+          config_theme: dark
+
+      # Render the full-year ISO contribution calendar.
+      - name: Generate contribution calendar
+        uses: lowlighter/metrics@latest
+        with:
+          filename: metrics/calendar.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: CodeWithBotinaOficial
+          base: ""
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year
+          config_timezone: America/Bogota
+
+      # Summarize language usage and recent language activity.
+      - name: Generate language metrics
+        uses: lowlighter/metrics@latest
+        with:
+          filename: metrics/languages.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: CodeWithBotinaOficial
+          base: ""
+          plugin_languages: yes
+          plugin_languages_analysis_timeout: 15
+          plugin_languages_analysis_timeout_repositories: 7.5
+          plugin_languages_categories: markup, programming
+          plugin_languages_colors: github
+          plugin_languages_limit: 8
+          plugin_languages_recent_categories: markup, programming
+          plugin_languages_recent_days: 14
+          plugin_languages_recent_load: 300
+          plugin_languages_sections: most-used
+          plugin_languages_threshold: 0%
+
+      # Render line statistics and featured repository information.
+      - name: Generate repository metrics
+        uses: lowlighter/metrics@latest
+        with:
+          filename: metrics/repos.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: CodeWithBotinaOficial
+          base: ""
+          plugin_lines: yes
+          plugin_lines_history_limit: 1
+          plugin_lines_repositories_limit: 4
+          plugin_lines_sections: base
+          plugin_repositories: yes
+          plugin_repositories_order: featured, pinned, starred, random
+
+      # Render recent public activity with timestamps.
+      - name: Generate activity metrics
+        uses: lowlighter/metrics@latest
+        with:
+          filename: metrics/activity.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: CodeWithBotinaOficial
+          base: ""
+          plugin_activity: yes
+          plugin_activity_days: 14
+          plugin_activity_filter: all
+          plugin_activity_limit: 5
+          plugin_activity_load: 300
+          plugin_activity_visibility: all
+          plugin_activity_timestamps: yes
+
+      # Render the current year's GitHub Skyline animation.
+      - name: Generate GitHub Skyline
+        uses: lowlighter/metrics@latest
+        with:
+          filename: metrics/skyline.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: CodeWithBotinaOficial
+          base: ""
+          plugin_skyline: yes
+          plugin_skyline_frames: 60
+          plugin_skyline_quality: 0.5
+          plugin_skyline_year: current-year
+          plugin_skyline_compatibility: "no"
+          plugin_skyline_settings: >-
+            {"url":"https://skyline.github.com/${login}/${year}",
+            "ready":"[...document.querySelectorAll('span')].map(span =>
+            span.innerText).includes('Share on Twitter')",
+            "wait":1,
+            "hide":"button, footer, a"}
+
+      # Commit generated files only when they differ; retain normal Git hooks.
+      - name: Commit and push metrics
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email \
+            "41898282+github-actions[bot]@users.noreply.github.com"
+          git add metrics/
+          git diff --cached --quiet && echo "No metrics changes" && exit 0
+          git commit \
+            -m "chore(metrics): update profile metrics [skip ci]"
+          git push
