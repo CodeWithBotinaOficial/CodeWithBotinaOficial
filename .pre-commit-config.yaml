@@ -1,0 +1,75 @@
+---
+default_install_hook_types: [pre-commit, commit-msg]
+default_stages: [pre-commit]
+
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: trailing-whitespace
+        exclude: ^metrics/.*\.svg$
+      - id: end-of-file-fixer
+        exclude: ^metrics/.*\.svg$
+      - id: check-yaml
+      - id: check-json
+      - id: check-toml
+      - id: check-added-large-files
+      - id: detect-private-key
+      - id: mixed-line-ending
+        exclude: ^metrics/.*\.svg$
+      - id: no-commit-to-branch
+        args: [--branch, main, --branch, master]
+        stages: [pre-push]
+
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.17.8
+    hooks:
+      - id: ruff
+      - id: ruff-format
+
+  - repo: https://github.com/pre-commit/mirrors-mypy
+    rev: v2.5.0
+    hooks:
+      - id: mypy
+        args: [scripts]
+        pass_filenames: false
+
+  - repo: local
+    hooks:
+      - id: pytest
+        name: Run tests
+        entry: pytest -q
+        language: system
+        pass_filenames: false
+        always_run: true
+        stages: [pre-commit]
+      - id: forbid-ai-coauthors
+        name: Forbid Co-authored-by and AI attribution trailers
+        entry: python scripts/check_commit_msg.py
+        language: python
+        stages: [commit-msg]
+        always_run: true
+
+  - repo: https://github.com/igorshubovych/markdownlint-cli
+    rev: v0.50.1
+    hooks:
+      - id: markdownlint
+        exclude: ^metrics/.*\.svg$
+        args:
+          - --disable
+          - MD013
+          - MD033
+          - MD034
+          - MD036
+          - MD041
+          - MD046
+
+  - repo: https://github.com/adrienverge/yamllint
+    rev: v1.38.0
+    hooks:
+      - id: yamllint
+
+  - repo: https://github.com/rhysd/actionlint
+    rev: v1.7.12
+    hooks:
+      - id: actionlint
