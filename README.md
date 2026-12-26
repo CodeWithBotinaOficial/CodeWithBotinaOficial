@@ -1,6 +1,5 @@
-<!-- Banner with dynamic typing -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:0099CC,100:0077B5&height=200&section=header&text=Diego%20Botina&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Engineer%20%7C%20System%20Architect%20%7C%20Open%20Source%20Advocate&descAlignY=55&descSize=18" width="100%"/>
+  <img src="assets/banner.png" alt="Diego Botina — Software Engineer &amp; System Architect" width="100%" />
 
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&random=false&width=600&lines=Building+Production-Ready+SaaS+%F0%9F%9A%80;Clean+Code+%26+Architecture+Advocate+%E2%9A%A1;Full-Stack+Developer+%7C+Cloud+%26+DevOps+%F0%9F%92%BB;Privacy-First+Solutions+%F0%9F%94%90;Open+Source+Contributor+%F0%9F%8C%9F" alt="Typing SVG" />
 </div>
@@ -13,6 +12,13 @@
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/codewithbotinaoficial)
   [![Portfolio](https://img.shields.io/badge/Portfolio-Live-00D4FF?style=for-the-badge&logo=google-chrome&logoColor=white)](https://portfolio.codewithbotina.com)
   [![Blog](https://img.shields.io/badge/Blog-Read-FF6B35?style=for-the-badge&logo=hashnode&logoColor=white)](https://blog.codewithbotina.com)
+
+  <p>
+    <img src="https://img.shields.io/badge/Focus-SaaS-0A66C2?style=flat-square" alt="Focus: SaaS" />
+    <img src="https://img.shields.io/badge/Focus-Clean%20Architecture-00C851?style=flat-square" alt="Focus: Clean Architecture" />
+    <img src="https://img.shields.io/badge/Focus-Cloud-2496ED?style=flat-square" alt="Focus: Cloud" />
+    <img src="https://img.shields.io/badge/Focus-Privacy--First-6A5ACD?style=flat-square" alt="Focus: Privacy-First" />
+  </p>
 
 </div>
 
@@ -77,6 +83,46 @@ I specialize in building **scalable systems** with **clean architecture**, focus
 ![CI/CD](https://img.shields.io/badge/CI%2FCD-239120?style=for-the-badge&logo=githubactions&logoColor=white)
 
 </div>
+
+---
+
+<a id="github-metrics-insights"></a>
+
+## 📊 GitHub Metrics & Insights ![Weekly metrics](https://img.shields.io/badge/Metrics-Weekly-00D4FF?style=flat-square)
+
+<p align="center">
+  <img src="metrics/base.svg" alt="GitHub base metrics" width="100%" />
+</p>
+
+<table>
+  <tbody>
+    <tr>
+      <td valign="top" width="50%">
+        <img src="metrics/calendar.svg" alt="Contribution calendar" width="100%" />
+      </td>
+      <td valign="top" width="50%">
+        <img src="metrics/languages.svg" alt="Most used languages" width="100%" />
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" width="50%">
+        <img src="metrics/repos.svg" alt="Repository metrics" width="100%" />
+      </td>
+      <td valign="top" width="50%">
+        <img src="metrics/skyline.svg" alt="GitHub Skyline" width="100%" />
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<details>
+  <summary><strong>🕒 Recent Activity</strong></summary>
+  <p align="center">
+    <img src="metrics/activity.svg" alt="Recent GitHub activity" width="100%" />
+  </p>
+</details>
+
+> These SVGs are auto-generated weekly by [`.github/workflows/metrics.yml`](.github/workflows/metrics.yml).
 
 ---
 
@@ -198,8 +244,8 @@ Educating the Spanish-speaking developer community on complex computer science c
 
 <div align="center">
 
-Current public repository totals, language diversity, and latest update are
-shown in the [Repository Snapshot](#repository-snapshot) above.
+Explore contribution trends, language usage, repositories, recent activity, and
+the GitHub Skyline in [GitHub Metrics & Insights](#github-metrics-insights).
 
 For current contribution activity and repository information, use GitHub's built-in views:
 
