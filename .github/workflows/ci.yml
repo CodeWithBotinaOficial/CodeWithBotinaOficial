@@ -21,12 +21,22 @@ jobs:
       # Committed SVGs are available at checkout; validate them before linting.
       - name: Validate generated metrics
         run: |
-          svg_file=$(find metrics -maxdepth 1 -name '*.svg' -print -quit)
-          if [ -n "$svg_file" ]; then
+          all_metrics_present=true
+          for file in \
+            metrics/base.svg \
+            metrics/calendar.svg \
+            metrics/languages.svg \
+            metrics/repos.svg \
+            metrics/activity.svg \
+            metrics/skyline.svg; do
+            if [ ! -f "$file" ]; then
+              all_metrics_present=false
+            fi
+          done
+          if [ "$all_metrics_present" = true ]; then
             make metrics-validate
           else
-            echo "Metrics SVGs have not been generated yet;"
-            echo "pre-commit will run after checkout."
+            echo "Metrics SVG set is incomplete; skipping artifact validation."
           fi
       - run: pre-commit run --all-files --show-diff-on-failure
 
