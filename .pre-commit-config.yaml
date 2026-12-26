@@ -33,6 +33,7 @@ repos:
       - id: mypy
         args: [scripts]
         pass_filenames: false
+        additional_dependencies: [types-requests]
 
   - repo: local
     hooks:

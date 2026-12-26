@@ -1,0 +1,170 @@
+---
+name: Update README
+
+on:
+  schedule:
+    - cron: "0 3 * * 1"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "README.md"
+      - "scripts/update_readme.py"
+      - "requirements.txt"
+      - ".github/workflows/update-readme.yml"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: update-readme-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 1
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Install updater dependencies
+        run: python -m pip install -r requirements.txt
+
+      - name: Run offline self-test
+        run: python scripts/update_readme.py --self-test
+
+      - name: Update README from GitHub API
+        id: update
+        env:
+          GH_TOKEN: ${{ secrets.METRICS_TOKEN }}
+        run: |
+          output=$(python scripts/update_readme.py)
+          printf '%s\n' "$output"
+          repository_count=$(printf '%s\n' "$output" |
+            sed -n 's/^Public repositories: //p')
+          echo "repository_count=$repository_count" >> "$GITHUB_OUTPUT"
+
+      - name: Validate generated marker blocks
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+
+          readme = Path("README.md").read_text(encoding="utf-8")
+          marker_pairs = [
+              ("<!-- AUTO:FEATURED:START -->", "<!-- AUTO:FEATURED:END -->"),
+              ("<!-- AUTO:REPOS:START -->", "<!-- AUTO:REPOS:END -->"),
+              ("<!-- AUTO:STATS:START -->", "<!-- AUTO:STATS:END -->"),
+          ]
+          for start_marker, end_marker in marker_pairs:
+              if (
+                  readme.count(start_marker) != 1
+                  or readme.count(end_marker) != 1
+              ):
+                  raise SystemExit(
+                      f"Missing or duplicate marker pair: {start_marker}"
+                  )
+              start = readme.index(start_marker) + len(start_marker)
+              end = readme.index(end_marker)
+              if end < start or not readme[start:end].strip():
+                  raise SystemExit(
+                      f"Empty or reversed marker block: {start_marker}"
+                  )
+          PY
+
+      - name: Detect README changes
+        id: changes
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Commit README update
+        if: steps.changes.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email \
+            "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "chore(readme): auto-update project sections [skip ci]"
+
+      - name: Push to main or open an update pull request
+        id: publish
+        if: steps.changes.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.METRICS_TOKEN }}
+        run: |
+          branch="chore/readme-auto-update"
+          readme_commit=$(git rev-parse HEAD)
+          if git push origin HEAD:main; then
+            echo "destination=main" >> "$GITHUB_OUTPUT"
+          else
+            echo "Direct push to main was rejected; publishing a pull request."
+            if git ls-remote --exit-code --heads origin "$branch" \
+              >/dev/null; then
+              git fetch origin "$branch"
+              git switch --create "$branch" --track "origin/$branch"
+            else
+              git switch --create "$branch"
+            fi
+            git show "$readme_commit:README.md" > README.md
+            git add README.md
+            if ! git diff --cached --quiet; then
+              commit_message="chore(readme): auto-update project sections"
+              commit_message="$commit_message [skip ci]"
+              git commit -m "$commit_message"
+            fi
+            git push --set-upstream origin "$branch"
+            pull_request=$(gh pr list \
+              --head "$GITHUB_REPOSITORY_OWNER:$branch" \
+              --base main \
+              --state open \
+              --json number \
+              --jq '.[0].number // empty')
+            if [ -z "$pull_request" ]; then
+              pr_body=$(cat <<'PR_BODY'
+          Automated update of the API-generated README
+          repository sections.
+
+          ## Checklist
+
+          - [ ] `pre-commit run --all-files` passes.
+          - [ ] No commit contains a `Co-authored-by:` trailer.
+          - [ ] Commit messages follow Conventional Commits.
+          - [ ] No secrets, tokens, or private keys added.
+          PR_BODY
+          )
+              gh pr create \
+                --base main \
+                --head "$branch" \
+                --title "chore(readme): auto-update project sections" \
+                --body "$pr_body"
+            else
+              echo "Updated existing pull request #$pull_request."
+            fi
+            echo "destination=pull-request" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Add job summary
+        if: always()
+        env:
+          REPOSITORY_COUNT: ${{ steps.update.outputs.repository_count }}
+          README_CHANGED: ${{ steps.changes.outputs.changed }}
+          DESTINATION: ${{ steps.publish.outputs.destination }}
+        run: |
+          {
+            echo "### README update"
+            echo "- Public repositories: ${REPOSITORY_COUNT:-unknown}"
+            echo "- README changed: ${README_CHANGED:-unknown}"
+            if [ -n "$DESTINATION" ]; then
+              echo "- Published to: $DESTINATION"
+            fi
+          } >> "$GITHUB_STEP_SUMMARY"

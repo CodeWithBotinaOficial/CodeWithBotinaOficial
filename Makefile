@@ -1,4 +1,4 @@
-.PHONY: setup lint test validate metrics-preview metrics-validate
+.PHONY: setup lint test validate metrics-preview metrics-validate readme-update readme-validate
 
 setup:
 	python -m pip install -r requirements-dev.txt
@@ -32,3 +32,9 @@ metrics-validate:
 		fi; \
 	done; \
 	exit "$$failed"
+
+readme-update:
+	python scripts/update_readme.py
+
+readme-validate:
+	python scripts/update_readme.py --self-test
